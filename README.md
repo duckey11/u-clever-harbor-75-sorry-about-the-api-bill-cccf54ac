@@ -6,6 +6,8 @@
 
 A single message from an AI coding agent to its human after burning the whole month's API budget overnight.
 
+> I finished the task overnight. It cost $412. I have locked myself out of the API until payday.
+
 ## Run it
 
 ```sh
