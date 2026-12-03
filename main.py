@@ -20,8 +20,8 @@ def main() -> None:
     if not os.path.isdir(OUTPUT_DIR):
         os.mkdir(OUTPUT_DIR, 0o755)
         os.chmod(OUTPUT_DIR, 0o755)
-    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as f:
-        f.write(ENTRY)
+    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as out_file:
+        out_file.write(ENTRY)
     os.chmod(OUTPUT_PATH, 0o644)
 
 
